@@ -1,0 +1,4 @@
+Ik heb mijn website getest op een verschelende apparaten en brouwer:
+
+- ipod touch versie 6
+op deze aparaat werkt mijn Css niet echt want ik gebruik 
