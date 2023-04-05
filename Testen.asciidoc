@@ -3,6 +3,7 @@ Ik heb mijn website getest op een verschelende apparaten en brouwer:
 - ipod touch versie 6
 op deze aparaat werkt mijn Css niet echt want ik gebruik kleur variabelen :root
 ![image](https://user-images.githubusercontent.com/54691201/230025139-f8a793be-51c2-4065-ad9a-8ee3b6de7054.png)
+blob:https://web.whatsapp.com/ba1638a7-c160-4728-a751-500a347a8679
 
 ![image](https://user-images.githubusercontent.com/54691201/230025186-44abb9e7-0a59-4ceb-91fb-56d2b846ad05.png)
  
