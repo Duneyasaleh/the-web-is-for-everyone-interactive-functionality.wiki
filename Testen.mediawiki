@@ -1,0 +1,12 @@
+Ik heb mijn website getest op een verschelende apparaten en brouwer:
+
+- ipod touch versie 6
+op deze aparaat werkt mijn Css niet echt want ik gebruik kleur variabelen :root
+https://user-images.githubusercontent.com/54691201/230026691-d7491340-856d-45c5-b58a-c9260f2a923f.png
+
+- iphone 5s
+
+
+
+
+
