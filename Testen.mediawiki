@@ -4,12 +4,15 @@ Ik heb mijn website getest op een verschelende apparaten en brouwer:
 op deze aparaat werkt mijn Css niet echt want ik gebruik kleur variabelen :root
 
 ![ipod](https://user-images.githubusercontent.com/54691201/230027044-072eee15-1765-40e6-80e9-028d9b36eb26.png)
+
 ![ipod2](https://user-images.githubusercontent.com/54691201/230027051-baebe23d-4225-4cf8-8557-c65e58f5c7d5.png)
 
 - iphone 5s
 
 ![iphone5](https://user-images.githubusercontent.com/54691201/230027116-26633012-ef6a-4c52-8a7d-c78754b57a4b.png)
+
 ![image](https://user-images.githubusercontent.com/54691201/230027182-402e0503-50ed-4d49-b5a8-f4b4fbe14c91.png)
+
 ![image](https://user-images.githubusercontent.com/54691201/230027245-8fac1747-59b9-4ae0-84ff-b26d1ce93954.png)
 
 
