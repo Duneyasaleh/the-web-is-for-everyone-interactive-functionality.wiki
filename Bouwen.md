@@ -12,6 +12,8 @@ Het is niet erg moeilijk of zo, omdat ik het in een vorig project wel op mijn co
 Toen probeerde ik een stekje toe te voegen in de API, wat een beetje moeilijk was omdat Suus het al had uitgelegd, maar toen stopte ze alles in één map (server.js) zonder een aparte router, was best verwarring, maar ik ben volhardend en geef niet snel op.
 Ik ging verder met het Justus-voorbeeld, het was niet erg duidelijk, maar ik bleef zoeken en ook op internet kijken en vond uiteindelijk een hele reeks bugs, maar wel gesloten.
 
+* https://github.com/Duneyasaleh/the-web-is-for-everyone-interactive-functionality/blob/2de6407cc7e615ad9c65cb8663169e0d338870b3/routes/stekjes.js#L15-L33
+
 Waar ik echt vastzit, is het formulier (action="/stekjes") . Ik denk dat ik de router-URL daarin moet plaatsen, maar blijkbaar moet ik de naam gebruiken van het bestand waar de router-post is
 
 * https://github.com/Duneyasaleh/the-web-is-for-everyone-interactive-functionality/blob/2de6407cc7e615ad9c65cb8663169e0d338870b3/views/stekje-aanmelden.ejs#L4-L26
