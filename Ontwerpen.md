@@ -11,12 +11,13 @@ In de eerste schets zie je de routers die ik in mijn project ga gebruiken:
 
 ![image](https://user-images.githubusercontent.com/54691201/228485116-f44ed3ae-ba99-487e-9b2c-8f7bb213696e.png)
 
-contol
+Control flow
 > Mijn eerste schets was niet duidelijk, ik heb na hulp van Ralph en Koop een nieuwe versie getekend.
 
 ![image](https://user-images.githubusercontent.com/54691201/230802429-802b662e-3347-4de4-8fb1-61ddae9425f5.png)
 
-> de nieuwe versie 
+> De nieuwe versie 
+
 ![image](https://user-images.githubusercontent.com/54691201/230802424-e8d4e2ad-65fb-4a62-92c9-091c95b44bd2.png)
 
 
